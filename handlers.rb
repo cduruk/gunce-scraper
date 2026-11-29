@@ -5,7 +5,7 @@
 # If the context has been handled by any of the handlers, the "Handled" flag is set.
 
 # DiaryComment >> FollowUpComment >> Message >> UserComment >> Friend
-require 'Hpricot'
+require 'hpricot'
 
 class HandlerChain
   attr_reader :Handled
@@ -142,7 +142,7 @@ class FriendHandler
   end
 
   def Handle(context)
-    @number = context.to_s.slice(/\d/) # => match any number
+    @number = context.to_s.slice(/\d+/) # => match any number
     puts "Dost Talebi \t\t #{@number}"
   end
   

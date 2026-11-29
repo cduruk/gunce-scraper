@@ -4,7 +4,7 @@
 require 'rubygems'
 require 'mechanize'
 require 'hpricot'
-require 'handlers' 
+require_relative 'handlers'
 
 if ARGV.length < 2
   puts "Kullanici adi ve sifre girmen lazim."
